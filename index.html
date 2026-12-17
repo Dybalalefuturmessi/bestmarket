@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="BestMarket — une sélection claire de produits utiles et populaires.">
+<title>BestMarket — Les trouvailles qui valent le détour</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">B</span><span>Best<span>Market</span></span></a>
+  <nav><a href="#catalogue">Catalogue</a><a href="#selection">Notre méthode</a><a href="#footer">À propos</a></nav>
+  <a class="nav-cta" href="#catalogue">Explorer <span>↗</span></a>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> LA SÉLECTION QUI ÉVOLUE</div>
+    <h1>Les bons produits.<br><em>Sans perdre de temps.</em></h1>
+    <p>BestMarket rassemble des idées d'achat utiles, des tendances et des sélections à découvrir. Un catalogue conçu pour être actualisé régulièrement.</p>
+    <div class="hero-actions"><a class="button primary" href="#catalogue">Découvrir la sélection <span>→</span></a><a class="text-link" href="#selection">Comment ça marche ?</a></div>
+    <div class="trust-row"><span>✦ Sélection organisée</span><span>↻ Actualisation prévue chaque semaine</span></div>
+  </div>
+  <div class="hero-art" aria-label="Illustration décorative">
+    <div class="orb orb-one"></div><div class="orb orb-two"></div>
+    <div class="floating-card card-top"><span class="mini-icon">✳</span><div><b>Des trouvailles utiles</b><small>Maison · Tech · Quotidien</small></div></div>
+    <div class="showcase">
+      <div class="showcase-label">BESTMARKET PICKS <span>01 / 100</span></div>
+      <div class="product-illustration"><div class="product-shadow"></div><div class="headphone"><i></i><b></b></div></div>
+      <div class="showcase-bottom"><div><small>SÉLECTION DÉMO</small><strong>La découverte du moment</strong></div><span class="round-arrow">↗</span></div>
+    </div>
+    <div class="floating-card card-bottom"><span class="star">★</span><div><b>100 emplacements</b><small>Catalogue évolutif</small></div></div>
+  </div>
+</section>
+<section class="ticker"><span>MAISON</span><i>✳</i><span>HIGH-TECH</span><i>✳</i><span>SPORT & BIEN-ÊTRE</span><i>✳</i><span>ANIMAUX</span><i>✳</i><span>QUOTIDIEN</span></section>
+<section class="catalog-section" id="catalogue">
+  <div class="section-heading"><div><div class="eyebrow dark">LE CATALOGUE</div><h2>À découvrir <em>maintenant.</em></h2><p>Une sélection claire, classée par univers.</p></div><div class="catalog-count"><strong id="activeCount">10</strong><span>produits de démonstration</span></div></div>
+  <div class="toolbar">
+    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Rechercher un produit…" aria-label="Rechercher un produit"></label>
+    <div class="filters" id="filters">
+      <button class="filter active" data-category="Tous">Tout voir</button>
+      <button class="filter" data-category="Maison">Maison</button>
+      <button class="filter" data-category="High-tech">High-tech</button>
+      <button class="filter" data-category="Sport">Sport</button>
+      <button class="filter" data-category="Animaux">Animaux</button>
+      <button class="filter" data-category="Bricolage">Bricolage</button>
+      <button class="filter" data-category="Auto">Auto</button>
+      <button class="filter" data-category="Loisirs">Loisirs</button>
+    </div>
+    <select id="sortSelect" aria-label="Trier les produits"><option value="featured">Notre sélection</option><option value="priceAsc">Prix croissant</option><option value="priceDesc">Prix décroissant</option><option value="rating">Meilleures notes démo</option></select>
+  </div>
+  <div class="demo-alert">ⓘ Version de démonstration : ces exemples ne sont pas des classements Amazon et les prix ne sont pas des offres marchandes. Les liens d'achat seront activés après intégration des données et comptes autorisés.</div>
+  <div class="product-grid" id="productGrid"><div class="loading">Chargement du catalogue…</div></div>
+  <div class="empty-state" id="emptyState" hidden>Aucun produit ne correspond à cette recherche.</div>
+</section>
+<section class="method" id="selection">
+  <div class="method-intro"><div class="eyebrow">LA MÉTHODE BESTMARKET</div><h2>Moins de bruit.<br><em>De meilleurs choix.</em></h2><p>Notre ambition : mettre en avant des produits pertinents à partir de données vérifiées, de tendances et de critères de qualité.</p></div>
+  <div class="method-steps">
+    <article><span>01</span><div><h3>Repérer</h3><p>Suivre les classements et les signaux de popularité accessibles légalement.</p></div><b>↗</b></article>
+    <article><span>02</span><div><h3>Évaluer</h3><p>Comparer la pertinence, le prix, la catégorie et le potentiel commercial.</p></div><b>↗</b></article>
+    <article><span>03</span><div><h3>Actualiser</h3><p>Réviser le catalogue chaque semaine et retirer les références obsolètes.</p></div><b>↗</b></article>
+  </div>
+</section>
+<section class="newsletter">
+  <div><div class="eyebrow">RESTER À L'AFFÛT</div><h2>Les nouveautés, <em>au bon moment.</em></h2><p>La fonctionnalité d'inscription sera activée lors du branchement d'un service d'emailing.</p></div>
+  <div class="newsletter-note">Bientôt disponible <span>✳</span></div>
+</section>
+</main>
+<footer id="footer"><a class="brand" href="#"><span class="brand-mark">B</span><span>Best<span>Market</span></span></a><p>Une sélection indépendante de produits à découvrir.</p><div class="footer-links"><a href="README.txt">Informations projet</a><span>© <span id="year"></span> BestMarket</span></div><small class="disclosure">BestMarket est un projet indépendant. Les liens affiliés, lorsqu'ils seront activés, seront signalés clairement. Amazon et ses marques sont la propriété de leurs détenteurs respectifs.</small></footer>
+<script src="app.js"></script>
+</body></html>

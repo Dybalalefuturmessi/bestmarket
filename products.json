@@ -1,0 +1,906 @@
+{
+  "catalogue_type": "DEMO — données non issues d'Amazon",
+  "last_updated": null,
+  "products": [
+    {
+      "id": "BM001",
+      "name": "Écouteurs sans fil",
+      "category": "High-tech",
+      "price": 29.99,
+      "rating": 4.5,
+      "tag": "Populaire",
+      "description": "Exemple de fiche produit à remplacer par une référence Amazon vérifiée."
+    },
+    {
+      "id": "BM002",
+      "name": "Lampe LED de bureau",
+      "category": "Maison",
+      "price": 24.9,
+      "rating": 4.4,
+      "tag": "Maison",
+      "description": "Exemple de fiche produit à remplacer par une référence Amazon vérifiée."
+    },
+    {
+      "id": "BM003",
+      "name": "Gourde isotherme",
+      "category": "Sport",
+      "price": 19.99,
+      "rating": 4.6,
+      "tag": "Quotidien",
+      "description": "Exemple de fiche produit à remplacer par une référence Amazon vérifiée."
+    },
+    {
+      "id": "BM004",
+      "name": "Organiseur de tiroir",
+      "category": "Maison",
+      "price": 14.5,
+      "rating": 4.3,
+      "tag": "Pratique",
+      "description": "Exemple de fiche produit à remplacer par une référence Amazon vérifiée."
+    },
+    {
+      "id": "BM005",
+      "name": "Support téléphone ajustable",
+      "category": "High-tech",
+      "price": 12.99,
+      "rating": 4.5,
+      "tag": "Petit prix",
+      "description": "Exemple de fiche produit à remplacer par une référence Amazon vérifiée."
+    },
+    {
+      "id": "BM006",
+      "name": "Tapis de fitness",
+      "category": "Sport",
+      "price": 22.9,
+      "rating": 4.4,
+      "tag": "Sport",
+      "description": "Exemple de fiche produit à remplacer par une référence Amazon vérifiée."
+    },
+    {
+      "id": "BM007",
+      "name": "Brosse de toilettage animaux",
+      "category": "Animaux",
+      "price": 11.9,
+      "rating": 4.2,
+      "tag": "Animaux",
+      "description": "Exemple de fiche produit à remplacer par une référence Amazon vérifiée."
+    },
+    {
+      "id": "BM008",
+      "name": "Kit d'embouts de précision",
+      "category": "Bricolage",
+      "price": 17.9,
+      "rating": 4.6,
+      "tag": "Atelier",
+      "description": "Exemple de fiche produit à remplacer par une référence Amazon vérifiée."
+    },
+    {
+      "id": "BM009",
+      "name": "Accessoire rangement voiture",
+      "category": "Auto",
+      "price": 16.9,
+      "rating": 4.1,
+      "tag": "Auto",
+      "description": "Exemple de fiche produit à remplacer par une référence Amazon vérifiée."
+    },
+    {
+      "id": "BM010",
+      "name": "Coffret loisirs créatifs",
+      "category": "Loisirs",
+      "price": 18.5,
+      "rating": 4.5,
+      "tag": "Loisirs",
+      "description": "Exemple de fiche produit à remplacer par une référence Amazon vérifiée."
+    },
+    {
+      "id": "BM011",
+      "name": "Emplacement catalogue 011",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM012",
+      "name": "Emplacement catalogue 012",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM013",
+      "name": "Emplacement catalogue 013",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM014",
+      "name": "Emplacement catalogue 014",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM015",
+      "name": "Emplacement catalogue 015",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM016",
+      "name": "Emplacement catalogue 016",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM017",
+      "name": "Emplacement catalogue 017",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM018",
+      "name": "Emplacement catalogue 018",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM019",
+      "name": "Emplacement catalogue 019",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM020",
+      "name": "Emplacement catalogue 020",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM021",
+      "name": "Emplacement catalogue 021",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM022",
+      "name": "Emplacement catalogue 022",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM023",
+      "name": "Emplacement catalogue 023",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM024",
+      "name": "Emplacement catalogue 024",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM025",
+      "name": "Emplacement catalogue 025",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM026",
+      "name": "Emplacement catalogue 026",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM027",
+      "name": "Emplacement catalogue 027",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM028",
+      "name": "Emplacement catalogue 028",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM029",
+      "name": "Emplacement catalogue 029",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM030",
+      "name": "Emplacement catalogue 030",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM031",
+      "name": "Emplacement catalogue 031",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM032",
+      "name": "Emplacement catalogue 032",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM033",
+      "name": "Emplacement catalogue 033",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM034",
+      "name": "Emplacement catalogue 034",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM035",
+      "name": "Emplacement catalogue 035",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM036",
+      "name": "Emplacement catalogue 036",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM037",
+      "name": "Emplacement catalogue 037",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM038",
+      "name": "Emplacement catalogue 038",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM039",
+      "name": "Emplacement catalogue 039",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM040",
+      "name": "Emplacement catalogue 040",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM041",
+      "name": "Emplacement catalogue 041",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM042",
+      "name": "Emplacement catalogue 042",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM043",
+      "name": "Emplacement catalogue 043",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM044",
+      "name": "Emplacement catalogue 044",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM045",
+      "name": "Emplacement catalogue 045",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM046",
+      "name": "Emplacement catalogue 046",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM047",
+      "name": "Emplacement catalogue 047",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM048",
+      "name": "Emplacement catalogue 048",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM049",
+      "name": "Emplacement catalogue 049",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM050",
+      "name": "Emplacement catalogue 050",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM051",
+      "name": "Emplacement catalogue 051",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM052",
+      "name": "Emplacement catalogue 052",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM053",
+      "name": "Emplacement catalogue 053",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM054",
+      "name": "Emplacement catalogue 054",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM055",
+      "name": "Emplacement catalogue 055",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM056",
+      "name": "Emplacement catalogue 056",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM057",
+      "name": "Emplacement catalogue 057",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM058",
+      "name": "Emplacement catalogue 058",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM059",
+      "name": "Emplacement catalogue 059",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM060",
+      "name": "Emplacement catalogue 060",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM061",
+      "name": "Emplacement catalogue 061",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM062",
+      "name": "Emplacement catalogue 062",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM063",
+      "name": "Emplacement catalogue 063",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM064",
+      "name": "Emplacement catalogue 064",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM065",
+      "name": "Emplacement catalogue 065",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM066",
+      "name": "Emplacement catalogue 066",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM067",
+      "name": "Emplacement catalogue 067",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM068",
+      "name": "Emplacement catalogue 068",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM069",
+      "name": "Emplacement catalogue 069",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM070",
+      "name": "Emplacement catalogue 070",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM071",
+      "name": "Emplacement catalogue 071",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM072",
+      "name": "Emplacement catalogue 072",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM073",
+      "name": "Emplacement catalogue 073",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM074",
+      "name": "Emplacement catalogue 074",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM075",
+      "name": "Emplacement catalogue 075",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM076",
+      "name": "Emplacement catalogue 076",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM077",
+      "name": "Emplacement catalogue 077",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM078",
+      "name": "Emplacement catalogue 078",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM079",
+      "name": "Emplacement catalogue 079",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM080",
+      "name": "Emplacement catalogue 080",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM081",
+      "name": "Emplacement catalogue 081",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM082",
+      "name": "Emplacement catalogue 082",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM083",
+      "name": "Emplacement catalogue 083",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM084",
+      "name": "Emplacement catalogue 084",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM085",
+      "name": "Emplacement catalogue 085",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM086",
+      "name": "Emplacement catalogue 086",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM087",
+      "name": "Emplacement catalogue 087",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM088",
+      "name": "Emplacement catalogue 088",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM089",
+      "name": "Emplacement catalogue 089",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM090",
+      "name": "Emplacement catalogue 090",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM091",
+      "name": "Emplacement catalogue 091",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM092",
+      "name": "Emplacement catalogue 092",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM093",
+      "name": "Emplacement catalogue 093",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM094",
+      "name": "Emplacement catalogue 094",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM095",
+      "name": "Emplacement catalogue 095",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM096",
+      "name": "Emplacement catalogue 096",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM097",
+      "name": "Emplacement catalogue 097",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM098",
+      "name": "Emplacement catalogue 098",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM099",
+      "name": "Emplacement catalogue 099",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    },
+    {
+      "id": "BM100",
+      "name": "Emplacement catalogue 100",
+      "category": "À compléter",
+      "price": null,
+      "rating": null,
+      "tag": "En attente",
+      "description": "Emplacement réservé à une référence produit vérifiée."
+    }
+  ]
+}
