@@ -1,29 +1,30 @@
-const state={products:[],category:"Tous",query:"",sort:"featured"};
-const icons={"Maison":"⌂","High-tech":"◉","Sport":"↗","Animaux":"♡","Bricolage":"⚒","Auto":"⌁","Loisirs":"✳","À compléter":"＋"};
-const euro=n=>new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR"}).format(n);
+const state={all:[],query:"",category:"",sort:"rank"};
+const fmt=n=>n==null?"—":new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR"}).format(n);
 async function init(){
  document.getElementById("year").textContent=new Date().getFullYear();
- try{const r=await fetch("products.json");const d=await r.json();state.products=d.products;render();}
- catch(e){document.getElementById("productGrid").innerHTML='<p>Impossible de charger le catalogue. Vérifiez que le site est servi par un serveur web.</p>';}
- document.getElementById("searchInput").addEventListener("input",e=>{state.query=e.target.value.toLowerCase();render();});
- document.getElementById("sortSelect").addEventListener("change",e=>{state.sort=e.target.value;render();});
- document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;state.category=b.dataset.category;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x===b));render();});
+ try{
+  const res=await fetch("products.json");const data=await res.json();state.all=data.products||[];
+  const valid=state.all.filter(p=>p.name&&p.asin);
+  const cats=[...new Set(valid.map(p=>p.category).filter(Boolean))].sort();
+  const select=document.getElementById("category");cats.forEach(c=>{const o=document.createElement("option");o.value=c;o.textContent=c;select.appendChild(o);});
+  select.addEventListener("change",e=>{state.category=e.target.value;render();});
+  document.getElementById("search").addEventListener("input",e=>{state.query=e.target.value.toLowerCase();render();});
+  document.getElementById("sort").addEventListener("change",e=>{state.sort=e.target.value;render();});
+  const stamp=data.last_successful_sync?new Date(data.last_successful_sync).toLocaleString("fr-FR"):"jamais";
+  document.getElementById("syncStatus").innerHTML='<span class="status-dot"></span><span>Dernière synchronisation : '+stamp+'</span>';
+  if(valid.length){document.getElementById("notice").innerHTML='<b>Catalogue connecté</b><br>'+valid.length+' références vérifiées sont chargées. Contrôlez les dates et les liens sur Amazon avant toute publication.';}
+  state.all=valid;render();
+ }catch(e){document.getElementById("rows").innerHTML='<tr><td colspan="7" class="loading">Impossible de charger products.json.</td></tr>';}
 }
 function render(){
- let list=state.products.filter(p=>p.price!==null);
- if(state.category!=="Tous")list=list.filter(p=>p.category===state.category);
- if(state.query)list=list.filter(p=>(p.name+" "+p.category+" "+p.description).toLowerCase().includes(state.query));
- if(state.sort==="priceAsc")list.sort((a,b)=>a.price-b.price);
- if(state.sort==="priceDesc")list.sort((a,b)=>b.price-a.price);
- if(state.sort==="rating")list.sort((a,b)=>(b.rating||0)-(a.rating||0));
- document.getElementById("activeCount").textContent=list.length;
- const grid=document.getElementById("productGrid");
- document.getElementById("emptyState").hidden=list.length>0;
- grid.innerHTML=list.map(p=>`<article class="product-card">
-  <div class="product-visual"><span class="product-tag">${esc(p.tag||"Sélection")}</span><span class="product-symbol">${icons[p.category]||"✳"}</span></div>
-  <div class="product-info"><div class="product-category">${esc(p.category)}</div><h3>${esc(p.name)}</h3>
-  <div class="product-meta"><span class="price">${euro(p.price)}</span><span class="rating">★ ${p.rating??"—"}</span></div>
-  <div class="product-link" title="Lien marchand non activé dans la version démo">Lien marchand à connecter <span>↗</span></div></div></article>`).join("");
+ let list=state.all.filter(p=>(!state.category||p.category===state.category)&&(!state.query||(p.name+" "+p.category+" "+p.asin).toLowerCase().includes(state.query)));
+ if(state.sort==="priceAsc")list.sort((a,b)=>(a.price??Infinity)-(b.price??Infinity));
+ if(state.sort==="priceDesc")list.sort((a,b)=>(b.price??-Infinity)-(a.price??-Infinity));
+ if(state.sort==="rating")list.sort((a,b)=>(b.rating??-Infinity)-(a.rating??-Infinity));
+ if(state.sort==="rank")list.sort((a,b)=>(a.position??a.sales_rank??Infinity)-(b.position??b.sales_rank??Infinity));
+ document.getElementById("rows").innerHTML=list.length?list.map((p,i)=>`<tr><td class="rank">#${p.position??i+1}</td><td><span class="product-name">${esc(p.name)}</span><br><span class="muted">${esc(p.asin||"")}</span></td><td>${esc(p.category||"—")}</td><td>${fmt(p.price)}</td><td>${p.rating==null?"—":"★ "+esc(p.rating)}</td><td>${esc(p.verified_at||"—")}</td><td>${p.affiliate_url?`<a class="buy-link" href="${safeUrl(p.affiliate_url)}" target="_blank" rel="nofollow sponsored noopener">Voir sur Amazon ↗</a>`:"<span class='muted'>Lien non activé</span>"}</td></tr>`).join(""):'<tr><td colspan="7" class="loading">Aucune donnée produit vérifiée n’est encore importée. Les 100 emplacements sont prêts.</td></tr>';
+ document.getElementById("empty").hidden=list.length>0;
 }
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function safeUrl(s){try{const u=new URL(s);return u.protocol==="https:"&&u.hostname.endsWith("amazon.fr")?u.href:"#";}catch{return "#";}}
 init();
